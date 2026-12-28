@@ -2,6 +2,7 @@ import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import { SplitText } from 'gsap/SplitText'
 import Lenis from 'lenis'
+import { createGallery } from './gallery.js'
 
 // The pin on the globe (Guwahati), and where the light trails fly to. [latitude, longitude]
 const HOME = [26.14, 91.74]
@@ -13,6 +14,13 @@ const PLACES = [
 gsap.registerPlugin(ScrollTrigger, SplitText)
 const calm = matchMedia('(prefers-reduced-motion: reduce)').matches
 
+let lenis
+createGallery({
+  calm,
+  scrollTo: (y) => (lenis ? lenis.scrollTo(y, { duration: 1.1 }) : scrollTo(0, y)),
+  onLayout: () => ScrollTrigger.refresh(),
+})
+
 // Dark menu text while clouds or daytime are behind it
 ScrollTrigger.create({
   trigger: '.dawn', start: '62% top', endTrigger: '.dusk', end: '38% top',
@@ -20,7 +28,7 @@ ScrollTrigger.create({
 })
 
 if (!calm) {
-  const lenis = new Lenis({ anchors: true })
+  lenis = new Lenis({ anchors: true })
   lenis.on('scroll', ScrollTrigger.update)
   gsap.ticker.add((t) => lenis.raf(t * 1000))
   gsap.ticker.lagSmoothing(0)
@@ -44,13 +52,6 @@ if (!calm) {
     scrollTrigger: { trigger: '.thread-top', start: 'top 60%', end: 'bottom 75%', scrub: 0.6 },
   })
   gsap.fromTo('.kite', { rotation: -4, svgOrigin: '1040 160' }, { rotation: 5, svgOrigin: '1040 160', duration: 2.6, ease: 'sine.inOut', yoyo: true, repeat: -1 })
-
-  gsap.utils.toArray('.art').forEach((el) => {
-    gsap.from(el, {
-      clipPath: 'inset(100% 0 0 0)', duration: 1.2, ease: 'expo.out',
-      scrollTrigger: { trigger: el.parentElement, start: 'top 85%' },
-    })
-  })
 }
 
 // The 3D code is loaded separately so the text appears first

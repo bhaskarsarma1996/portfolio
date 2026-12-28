@@ -47,23 +47,29 @@
 
       <div class="day">
         <section class="work" id="work">
-          <h2>Selected work</h2>
+          <div class="gallery">
+          <div class="stage">
+          <div class="stage-head">
+            <h2>Selected work</h2>
+            <div class="turns">
+              <button class="turn" type="button" aria-label="Previous project"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 5.5 8 12l6.5 6.5" /></svg></button>
+              <span class="count" aria-live="polite"></span>
+              <button class="turn" type="button" aria-label="Next project"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 5.5 16 12l-6.5 6.5" /></svg></button>
+            </div>
+          </div>
           <!-- To use a screenshot, put it in portfolio/public/ and replace the <svg> with <img src="/my-shot.jpg" alt="What it shows" /> -->
           <div class="projects">
             <article class="project">
-              <div class="art art-a">
-                <svg viewBox="0 0 400 300" aria-hidden="true">
-                  <path fill="#5aaeea" d="M128 34h150v214H128z" transform="rotate(-7 200 150)" />
-                  <path fill="#fff" d="M126 36h152v218H126z" />
-                  <path stroke="#0a3f8a" stroke-width="9" d="M146 66h64" />
-                  <path stroke="#a9cdee" stroke-width="7" d="M146 100h112M146 124h112M146 148h112M146 172h70" />
-                  <circle cx="270" cy="226" r="37" fill="#ffd36b" />
-                  <path fill="none" stroke="#0b2340" stroke-width="8" d="m253 227 12 12 22-25" />
-                </svg>
+              <div class="art art-video">
+                <video controls playsinline preload="none" poster="/videos/purchase-orders-demo.jpg" aria-label="Demo of the purchase order portal, 21 seconds, no sound, with captions">
+                  <source src="/videos/purchase-orders-demo.mp4" type="video/mp4" />
+                </video>
               </div>
+              <div class="caption">
               <h3>Purchase order and vendor portal</h3>
               <p>Keeps purchase orders, approvals, payment status and vendor records in one place. Built with Google Apps Script.</p>
               <p class="links"><span>Private app, demo on request</span></p>
+              </div>
             </article>
 
             <article class="project">
@@ -76,54 +82,56 @@
                   <g fill="#0b2340" stroke="#8ecbf5" stroke-width="7"><circle cx="114" cy="228" r="24" /><circle cx="284" cy="228" r="24" /></g>
                 </svg>
               </div>
+              <div class="caption">
               <h3>Vehicle fleet and documents</h3>
               <p>One app for vehicle records and the paperwork that goes with them.</p>
               <p class="links"><a href="https://script.google.com/macros/s/AKfycbzdRICLXKWHPXthWtlIEqkILUYWZro7Nka01pDNqN4kAOaG3Hk9HHI6cfLhrEYvRaSF/exec" target="_blank" rel="noopener">Open app</a> <span>Google sign-in needed</span></p>
+              </div>
             </article>
 
             <article class="project">
-              <div class="art art-c">
-                <svg viewBox="0 0 400 300" aria-hidden="true">
-                  <path fill="#ffd36b" d="M110 74h178v112H110z" /><ellipse cx="110" cy="130" rx="25" ry="56" fill="#fff" /><ellipse cx="288" cy="130" rx="25" ry="56" fill="#ffd36b" />
-                  <ellipse cx="110" cy="130" rx="8" ry="18" fill="#0a3f8a" />
-                  <path fill="#0a3f8a" d="M56 196h288v20H56z" /><path fill="#2f8fe0" d="M96 216h208l22 46H74z" />
-                  <path fill="#fff" d="M160 226h80v24h-80z" /><path stroke="#0b2340" stroke-width="6" d="M172 238h36M216 238h12" />
-                </svg>
+              <div class="art art-video">
+                <video controls playsinline preload="none" poster="/videos/paper-mill-demo.jpg" aria-label="Demo of the paper mill system, 1 minute, no sound, with captions">
+                  <source src="/videos/paper-mill-demo.mp4" type="video/mp4" />
+                </video>
               </div>
+              <div class="caption">
               <h3>Raw material intake for a kraft paper mill</h3>
               <p>Follows each load through the weighbridge, quality lab, rates and accounts.</p>
               <p class="links"><a href="https://script.google.com/macros/s/AKfycbwlv0Mc6qXhQXMmxaHx4uN-2ZCIsJCK2q6FyAdPVr7x7P0ydUwiZopbcmwoSy2_R4tlAg/exec" target="_blank" rel="noopener">Open app</a> <span>Login needed</span></p>
+              </div>
             </article>
 
             <article class="project">
-              <div class="art art-d">
-                <svg viewBox="0 0 400 300" aria-hidden="true">
-                  <g><path fill="#d9efff" d="M60 178h84v84H60z" /><path fill="#fff" d="M158 178h84v84h-84z" /><path fill="#d9efff" d="M256 178h84v84h-84z" /><path fill="#fff" d="M109 82h84v84h-84z" /><path fill="#ffd36b" d="M207 82h84v84h-84z" /></g>
-                  <path fill="#0a3f8a" d="M94 178h16v28H94zM192 178h16v28h-16zM290 178h16v28h-16zM143 82h16v28h-16zM241 82h16v28h-16z" />
-                </svg>
+              <div class="art art-video">
+                <video controls playsinline preload="none" poster="/videos/erp-demo.jpg" aria-label="Demo of the e-commerce ERP, 1 minute, with sound and captions">
+                  <source src="/videos/erp-demo.mp4" type="video/mp4" />
+                </video>
               </div>
+              <div class="caption">
               <h3>E-commerce ERP and order management</h3>
               <p>Orders, inventory, incoming stock and profit and loss, with alerts for low stock and orders on hold.</p>
               <p class="links"><a href="https://script.google.com/macros/s/AKfycbwiMZ2etLeUQ-1GFIXlxlg_xVL__wWtSvPD6WxEuJmz3iYZNLvV3l21BfB3LDWcP-RrCw/exec" target="_blank" rel="noopener">Open app</a></p>
+              </div>
             </article>
 
             <article class="project">
-              <div class="art art-e">
-                <svg viewBox="0 0 700 300" aria-hidden="true">
-                  <path stroke="#8ecbf5" stroke-width="8" d="M130 150h440" />
-                  <g fill="#fff"><circle cx="130" cy="150" r="66" /><circle cx="350" cy="150" r="66" /></g><circle cx="570" cy="150" r="66" fill="#ffd36b" />
-                  <g fill="#0a3f8a"><circle cx="130" cy="130" r="19" /><path d="M94 186a36 30 0 0 1 72 0z" /><path d="M324 112h52v76h-52z" /></g>
-                  <path stroke="#fff" stroke-width="6" d="M334 132h32M334 148h32M334 164h20" />
-                  <path fill="none" stroke="#0b2340" stroke-width="11" d="m542 152 20 20 36-42" />
-                </svg>
+              <div class="art art-video">
+                <video controls playsinline preload="none" poster="/videos/onboarding-demo.jpg" aria-label="Demo of the healthcare onboarding portal, 43 seconds, no sound, with captions">
+                  <source src="/videos/onboarding-demo.mp4" type="video/mp4" />
+                </video>
               </div>
+              <div class="caption">
               <h3>Healthcare onboarding portal</h3>
               <p>Candidates submit their details in one view. HR tracks documents, sends reminders and schedules orientation in another.</p>
               <p class="links">
                 <a href="https://script.google.com/macros/s/AKfycbyTO9OlSShuDzssEXD_XLWQlXaKeUsI2PzoG4Qw9ywd45Q9v1uRHpEXuMlWBBNu2vVS/exec" target="_blank" rel="noopener">Candidate portal</a>
                 <a href="https://script.google.com/macros/s/AKfycbyTO9OlSShuDzssEXD_XLWQlXaKeUsI2PzoG4Qw9ywd45Q9v1uRHpEXuMlWBBNu2vVS/exec?page=hr" target="_blank" rel="noopener">HR dashboard</a>
               </p>
+              </div>
             </article>
+          </div>
+          </div>
           </div>
 
           <h3 class="more-title">More from my day job</h3>
